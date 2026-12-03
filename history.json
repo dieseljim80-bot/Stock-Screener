@@ -1,406 +1,434 @@
 {
-  "CVI": {
-    "first_seen": "2026-11-18",
-    "rank": 1
-  },
   "AMSF": {
     "first_seen": "2026-11-03",
-    "rank": 2
+    "rank": 1
   },
   "ANDE": {
     "first_seen": "2026-11-06",
+    "rank": 2
+  },
+  "AVAL": {
+    "first_seen": "2026-12-03",
     "rank": 3
   },
-  "ANIP": {
-    "first_seen": "2026-12-02",
+  "BBAR": {
+    "first_seen": "2026-12-03",
     "rank": 4
   },
-  "ATLC": {
-    "first_seen": "2026-12-02",
+  "BBW": {
+    "first_seen": "2026-12-03",
     "rank": 5
   },
-  "AU": {
-    "first_seen": "2026-12-02",
+  "BLBD": {
+    "first_seen": "2026-12-03",
     "rank": 6
   },
-  "BCS": {
-    "first_seen": "2026-12-02",
+  "CAAP": {
+    "first_seen": "2026-12-03",
     "rank": 7
   },
-  "BSM": {
-    "first_seen": "2026-12-02",
+  "CASH": {
+    "first_seen": "2026-12-03",
     "rank": 8
   },
-  "DAC": {
-    "first_seen": "2026-12-02",
+  "CMCL": {
+    "first_seen": "2026-12-03",
     "rank": 9
   },
-  "DINO": {
-    "first_seen": "2026-12-02",
+  "CVI": {
+    "first_seen": "2026-11-18",
     "rank": 10
-  },
-  "EC": {
-    "first_seen": "2026-12-02",
-    "rank": 11
-  },
-  "EOG": {
-    "first_seen": "2026-12-02",
-    "rank": 12
-  },
-  "EQNR": {
-    "first_seen": "2026-12-02",
-    "rank": 13
-  },
-  "ETOR": {
-    "first_seen": "2026-12-02",
-    "rank": 14
-  },
-  "GCO": {
-    "first_seen": "2026-12-01",
-    "rank": 15
-  },
-  "GNK": {
-    "first_seen": "2026-12-02",
-    "rank": 16
-  },
-  "GRFS": {
-    "first_seen": "2026-12-02",
-    "rank": 17
-  },
-  "HAFN": {
-    "first_seen": "2026-12-02",
-    "rank": 18
-  },
-  "HAPN": {
-    "first_seen": "2026-12-02",
-    "rank": 19
-  },
-  "HMY": {
-    "first_seen": "2026-12-02",
-    "rank": 20
-  },
-  "HSBC": {
-    "first_seen": "2026-12-02",
-    "rank": 21
-  },
-  "IMKTA": {
-    "first_seen": "2026-12-01",
-    "rank": 22
-  },
-  "INR": {
-    "first_seen": "2026-12-02",
-    "rank": 23
-  },
-  "KBR": {
-    "first_seen": "2026-12-02",
-    "rank": 24
-  },
-  "KYIV": {
-    "first_seen": "2026-12-02",
-    "rank": 25
-  },
-  "LDOS": {
-    "first_seen": "2026-12-02",
-    "rank": 26
-  },
-  "MPC": {
-    "first_seen": "2026-12-02",
-    "rank": 27
-  },
-  "MRX": {
-    "first_seen": "2026-12-02",
-    "rank": 28
-  },
-  "MUR": {
-    "first_seen": "2026-12-02",
-    "rank": 29
-  },
-  "NCLH": {
-    "first_seen": "2026-12-02",
-    "rank": 30
-  },
-  "NEM": {
-    "first_seen": "2026-12-02",
-    "rank": 31
-  },
-  "NPB": {
-    "first_seen": "2026-12-02",
-    "rank": 32
-  },
-  "OFG": {
-    "first_seen": "2026-12-02",
-    "rank": 33
-  },
-  "PARR": {
-    "first_seen": "2026-12-02",
-    "rank": 34
-  },
-  "SBC": {
-    "first_seen": "2026-12-02",
-    "rank": 35
-  },
-  "TS": {
-    "first_seen": "2026-12-02",
-    "rank": 36
-  },
-  "TTE": {
-    "first_seen": "2026-12-02",
-    "rank": 37
-  },
-  "VRRM": {
-    "first_seen": "2026-11-07",
-    "rank": 38
-  },
-  "YELP": {
-    "first_seen": "2026-12-02",
-    "rank": 39
-  },
-  "ZM": {
-    "first_seen": "2026-12-02",
-    "rank": 40
-  },
-  "AVBC": {
-    "first_seen": "2026-12-01",
-    "rank": 41
-  },
-  "BEKE": {
-    "first_seen": "2026-12-02",
-    "rank": 42
-  },
-  "BG": {
-    "first_seen": "2026-12-02",
-    "rank": 43
-  },
-  "BILI": {
-    "first_seen": "2026-12-02",
-    "rank": 44
-  },
-  "BKNG": {
-    "first_seen": "2026-12-02",
-    "rank": 45
-  },
-  "CBSH": {
-    "first_seen": "2026-12-02",
-    "rank": 46
-  },
-  "CCLD": {
-    "first_seen": "2026-12-02",
-    "rank": 47
-  },
-  "CDLR": {
-    "first_seen": "2026-11-25",
-    "rank": 48
-  },
-  "CENT": {
-    "first_seen": "2026-11-26",
-    "rank": 49
-  },
-  "CENTA": {
-    "first_seen": "2026-11-26",
-    "rank": 50
-  },
-  "CHA": {
-    "first_seen": "2026-12-02",
-    "rank": 51
-  },
-  "CKX": {
-    "first_seen": "2026-12-02",
-    "rank": 52
-  },
-  "CTVA": {
-    "first_seen": "2026-11-14",
-    "rank": 53
   },
   "DGICA": {
     "first_seen": "2026-12-02",
-    "rank": 54
+    "rank": 11
   },
-  "DRD": {
+  "EC": {
     "first_seen": "2026-12-02",
-    "rank": 55
+    "rank": 12
   },
-  "DUOT": {
-    "first_seen": "2026-12-02",
-    "rank": 56
+  "EIX": {
+    "first_seen": "2026-12-03",
+    "rank": 13
   },
-  "E": {
-    "first_seen": "2026-12-02",
-    "rank": 57
+  "FBP": {
+    "first_seen": "2026-12-03",
+    "rank": 14
   },
-  "EBF": {
-    "first_seen": "2026-12-02",
-    "rank": 58
+  "FSLR": {
+    "first_seen": "2026-12-03",
+    "rank": 15
   },
-  "EDD": {
-    "first_seen": "2026-12-02",
-    "rank": 59
+  "GASS": {
+    "first_seen": "2026-12-03",
+    "rank": 16
   },
-  "EPD": {
-    "first_seen": "2026-12-02",
-    "rank": 60
-  },
-  "ESNT": {
-    "first_seen": "2026-12-02",
-    "rank": 61
-  },
-  "ETD": {
-    "first_seen": "2026-11-21",
-    "rank": 62
-  },
-  "FCBC": {
-    "first_seen": "2026-12-02",
-    "rank": 63
-  },
-  "FF": {
-    "first_seen": "2026-12-02",
-    "rank": 64
-  },
-  "FIVN": {
-    "first_seen": "2026-12-01",
-    "rank": 65
-  },
-  "FTAI": {
-    "first_seen": "2026-12-02",
-    "rank": 66
-  },
-  "GAIN": {
-    "first_seen": "2026-12-02",
-    "rank": 67
+  "GAU": {
+    "first_seen": "2026-12-03",
+    "rank": 17
   },
   "GDS": {
     "first_seen": "2026-11-17",
+    "rank": 18
+  },
+  "GLAD": {
+    "first_seen": "2026-12-03",
+    "rank": 19
+  },
+  "GRFS": {
+    "first_seen": "2026-12-02",
+    "rank": 20
+  },
+  "HOPE": {
+    "first_seen": "2026-12-03",
+    "rank": 21
+  },
+  "HTB": {
+    "first_seen": "2026-12-03",
+    "rank": 22
+  },
+  "IMKTA": {
+    "first_seen": "2026-12-01",
+    "rank": 23
+  },
+  "MCY": {
+    "first_seen": "2026-12-03",
+    "rank": 24
+  },
+  "NPB": {
+    "first_seen": "2026-12-02",
+    "rank": 25
+  },
+  "NTRS": {
+    "first_seen": "2026-12-03",
+    "rank": 26
+  },
+  "OFG": {
+    "first_seen": "2026-12-02",
+    "rank": 27
+  },
+  "SGHC": {
+    "first_seen": "2026-12-03",
+    "rank": 28
+  },
+  "USCB": {
+    "first_seen": "2026-12-03",
+    "rank": 29
+  },
+  "VRRM": {
+    "first_seen": "2026-11-07",
+    "rank": 30
+  },
+  "WDH": {
+    "first_seen": "2026-12-03",
+    "rank": 31
+  },
+  "ZVRA": {
+    "first_seen": "2026-12-03",
+    "rank": 32
+  },
+  "AEBI": {
+    "first_seen": "2026-12-03",
+    "rank": 33
+  },
+  "APOG": {
+    "first_seen": "2026-12-03",
+    "rank": 34
+  },
+  "ASGI": {
+    "first_seen": "2026-12-03",
+    "rank": 35
+  },
+  "BBY": {
+    "first_seen": "2026-12-03",
+    "rank": 36
+  },
+  "BFH": {
+    "first_seen": "2026-12-03",
+    "rank": 37
+  },
+  "BIDU": {
+    "first_seen": "2026-12-03",
+    "rank": 38
+  },
+  "BOKF": {
+    "first_seen": "2026-12-03",
+    "rank": 39
+  },
+  "CAI": {
+    "first_seen": "2026-12-03",
+    "rank": 40
+  },
+  "CAL": {
+    "first_seen": "2026-12-03",
+    "rank": 41
+  },
+  "CBAN": {
+    "first_seen": "2026-12-03",
+    "rank": 42
+  },
+  "CBSH": {
+    "first_seen": "2026-12-02",
+    "rank": 43
+  },
+  "CCNE": {
+    "first_seen": "2026-12-03",
+    "rank": 44
+  },
+  "CDLR": {
+    "first_seen": "2026-11-25",
+    "rank": 45
+  },
+  "CENT": {
+    "first_seen": "2026-11-26",
+    "rank": 46
+  },
+  "CENTA": {
+    "first_seen": "2026-11-26",
+    "rank": 47
+  },
+  "CFR": {
+    "first_seen": "2026-12-03",
+    "rank": 48
+  },
+  "CSR": {
+    "first_seen": "2026-12-03",
+    "rank": 49
+  },
+  "CTVA": {
+    "first_seen": "2026-11-14",
+    "rank": 50
+  },
+  "CUBI": {
+    "first_seen": "2026-12-03",
+    "rank": 51
+  },
+  "CVBF": {
+    "first_seen": "2026-12-03",
+    "rank": 52
+  },
+  "CXT": {
+    "first_seen": "2026-12-03",
+    "rank": 53
+  },
+  "CYH": {
+    "first_seen": "2026-12-03",
+    "rank": 54
+  },
+  "DHX": {
+    "first_seen": "2026-12-03",
+    "rank": 55
+  },
+  "DMC": {
+    "first_seen": "2026-12-03",
+    "rank": 56
+  },
+  "DXC": {
+    "first_seen": "2026-12-03",
+    "rank": 57
+  },
+  "DY": {
+    "first_seen": "2026-12-03",
+    "rank": 58
+  },
+  "EBF": {
+    "first_seen": "2026-12-02",
+    "rank": 59
+  },
+  "EQBK": {
+    "first_seen": "2026-12-03",
+    "rank": 60
+  },
+  "ETD": {
+    "first_seen": "2026-11-21",
+    "rank": 61
+  },
+  "FCBC": {
+    "first_seen": "2026-12-02",
+    "rank": 62
+  },
+  "FCF": {
+    "first_seen": "2026-12-03",
+    "rank": 63
+  },
+  "FFIN": {
+    "first_seen": "2026-12-03",
+    "rank": 64
+  },
+  "FHB": {
+    "first_seen": "2026-12-03",
+    "rank": 65
+  },
+  "FLNG": {
+    "first_seen": "2026-12-03",
+    "rank": 66
+  },
+  "FMNB": {
+    "first_seen": "2026-12-03",
+    "rank": 67
+  },
+  "FRME": {
+    "first_seen": "2026-12-03",
     "rank": 68
   },
-  "GEMI": {
-    "first_seen": "2026-12-02",
+  "GIB": {
+    "first_seen": "2026-12-03",
     "rank": 69
+  },
+  "GPRE": {
+    "first_seen": "2026-12-03",
+    "rank": 70
+  },
+  "GS": {
+    "first_seen": "2026-12-03",
+    "rank": 71
   },
   "GSBD": {
     "first_seen": "2026-12-02",
-    "rank": 70
+    "rank": 72
+  },
+  "HFWA": {
+    "first_seen": "2026-12-03",
+    "rank": 73
   },
   "HLNE": {
     "first_seen": "2026-12-02",
-    "rank": 71
+    "rank": 74
   },
   "HUBG": {
     "first_seen": "2026-12-01",
-    "rank": 72
-  },
-  "HUBS": {
-    "first_seen": "2026-12-02",
-    "rank": 73
+    "rank": 75
   },
   "HWC": {
     "first_seen": "2026-11-14",
-    "rank": 74
-  },
-  "IMXI": {
-    "first_seen": "2026-12-02",
-    "rank": 75
-  },
-  "IT": {
-    "first_seen": "2026-12-02",
     "rank": 76
   },
-  "ITRG": {
-    "first_seen": "2026-12-02",
+  "IBOC": {
+    "first_seen": "2026-12-03",
     "rank": 77
   },
-  "ITRN": {
-    "first_seen": "2026-12-02",
+  "JEF": {
+    "first_seen": "2026-12-03",
     "rank": 78
   },
-  "JRI": {
-    "first_seen": "2026-12-02",
+  "LOB": {
+    "first_seen": "2026-12-03",
     "rank": 79
   },
-  "KGEI": {
-    "first_seen": "2026-11-17",
+  "MATX": {
+    "first_seen": "2026-12-03",
     "rank": 80
   },
-  "MEGI": {
-    "first_seen": "2026-12-02",
+  "MC": {
+    "first_seen": "2026-12-03",
     "rank": 81
   },
-  "MET": {
-    "first_seen": "2026-12-02",
+  "MNR": {
+    "first_seen": "2026-12-03",
     "rank": 82
   },
-  "MPLX": {
-    "first_seen": "2026-12-02",
+  "MRBK": {
+    "first_seen": "2026-12-03",
     "rank": 83
-  },
-  "MUX": {
-    "first_seen": "2026-12-02",
-    "rank": 84
-  },
-  "NLOP": {
-    "first_seen": "2026-12-02",
-    "rank": 85
   },
   "NOAH": {
     "first_seen": "2026-11-26",
-    "rank": 86
+    "rank": 84
   },
   "NTNX": {
     "first_seen": "2026-11-26",
+    "rank": 85
+  },
+  "NWBI": {
+    "first_seen": "2026-12-03",
+    "rank": 86
+  },
+  "PBF": {
+    "first_seen": "2026-12-03",
     "rank": 87
   },
-  "PAA": {
-    "first_seen": "2026-12-02",
+  "PGC": {
+    "first_seen": "2026-12-03",
     "rank": 88
-  },
-  "PGY": {
-    "first_seen": "2026-12-02",
-    "rank": 89
   },
   "PHI": {
     "first_seen": "2026-11-28",
-    "rank": 90
+    "rank": 89
   },
   "PRAA": {
     "first_seen": "2026-11-10",
+    "rank": 90
+  },
+  "QXL": {
+    "first_seen": "2026-12-03",
     "rank": 91
   },
-  "RBBN": {
-    "first_seen": "2026-12-02",
+  "REX": {
+    "first_seen": "2026-12-03",
     "rank": 92
   },
-  "REPX": {
-    "first_seen": "2026-12-02",
+  "RQI": {
+    "first_seen": "2026-12-03",
     "rank": 93
-  },
-  "RNG": {
-    "first_seen": "2026-12-02",
-    "rank": 94
   },
   "SFNC": {
     "first_seen": "2026-12-02",
+    "rank": 94
+  },
+  "SMBK": {
+    "first_seen": "2026-12-03",
     "rank": 95
+  },
+  "SPH": {
+    "first_seen": "2026-12-03",
+    "rank": 96
+  },
+  "SSL": {
+    "first_seen": "2026-12-03",
+    "rank": 97
+  },
+  "TCBK": {
+    "first_seen": "2026-12-03",
+    "rank": 98
+  },
+  "TCBX": {
+    "first_seen": "2026-12-03",
+    "rank": 99
   },
   "TPR": {
     "first_seen": "2026-12-02",
-    "rank": 96
+    "rank": 100
   },
-  "USAC": {
-    "first_seen": "2026-12-02",
-    "rank": 97
+  "UGI": {
+    "first_seen": "2026-12-03",
+    "rank": 101
+  },
+  "VRTS": {
+    "first_seen": "2026-12-03",
+    "rank": 102
+  },
+  "VSXY": {
+    "first_seen": "2026-12-03",
+    "rank": 103
+  },
+  "VVX": {
+    "first_seen": "2026-12-03",
+    "rank": 104
   },
   "WAFD": {
     "first_seen": "2026-12-02",
-    "rank": 98
+    "rank": 105
   },
   "WB": {
     "first_seen": "2026-11-18",
-    "rank": 99
+    "rank": 106
   },
   "XIFR": {
     "first_seen": "2026-11-25",
-    "rank": 100
+    "rank": 107
   },
-  "XOM": {
-    "first_seen": "2026-12-02",
-    "rank": 101
+  "YUM": {
+    "first_seen": "2026-12-03",
+    "rank": 108
   }
 }
