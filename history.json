@@ -311,8 +311,8 @@
     "first_seen": "2026-12-03",
     "rank": 78
   },
-  "LOB": {
-    "first_seen": "2026-12-03",
+  "KRP": {
+    "first_seen": "2026-12-04",
     "rank": 79
   },
   "MATX": {
@@ -379,56 +379,64 @@
     "first_seen": "2026-12-03",
     "rank": 95
   },
-  "SPH": {
-    "first_seen": "2026-12-03",
+  "SNDK": {
+    "first_seen": "2026-12-04",
     "rank": 96
   },
-  "SSL": {
-    "first_seen": "2026-12-03",
+  "SPFI": {
+    "first_seen": "2026-12-04",
     "rank": 97
   },
-  "TCBK": {
+  "SPH": {
     "first_seen": "2026-12-03",
     "rank": 98
   },
-  "TCBX": {
+  "SSL": {
     "first_seen": "2026-12-03",
     "rank": 99
   },
-  "TPR": {
-    "first_seen": "2026-12-02",
+  "TCBK": {
+    "first_seen": "2026-12-03",
     "rank": 100
   },
-  "UGI": {
+  "TCBX": {
     "first_seen": "2026-12-03",
     "rank": 101
   },
-  "VRTS": {
-    "first_seen": "2026-12-03",
+  "TPR": {
+    "first_seen": "2026-12-02",
     "rank": 102
   },
-  "VSXY": {
+  "UGI": {
     "first_seen": "2026-12-03",
     "rank": 103
   },
-  "VVX": {
+  "VRTS": {
     "first_seen": "2026-12-03",
     "rank": 104
   },
+  "VSXY": {
+    "first_seen": "2026-12-03",
+    "rank": 105
+  },
+  "VVX": {
+    "first_seen": "2026-12-03",
+    "rank": 106
+  },
   "WAFD": {
     "first_seen": "2026-12-02",
-    "rank": 105
+    "rank": 107
   },
   "WB": {
     "first_seen": "2026-11-18",
-    "rank": 106
+    "rank": 108
   },
   "XIFR": {
     "first_seen": "2026-11-25",
-    "rank": 107
+    "rank": 109
   },
   "YUM": {
     "first_seen": "2026-12-03",
-    "rank": 108
+    "rank": 110
   }
 }
